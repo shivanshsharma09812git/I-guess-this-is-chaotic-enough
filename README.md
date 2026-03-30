@@ -11,3 +11,5 @@ Move around with explosions, destroy buildings and people to get points
 ## Will this get any updates?
 No.
 
+## Why the codebase is bad?
+This codebase was made in a rush and pressure.
