@@ -1,1 +1,13 @@
 # I-guess-this-is-chaotic-enough
+I guess this is chaotic enough is game created for jam. written in html5 canvas + javascript
+
+## How to play
+Move around with explosions, destroy buildings and people to get points
+
+## Knows bugs
+ * Player falls from the top of a building. 
+ * issue related to: player's reaction on collision.
+
+## Will this get any updates?
+No.
+
